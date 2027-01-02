@@ -139,7 +139,7 @@ Research of 2026-12-26. Nothing in the repository was changed.
 - PDMX `WX8aoJ`, declared free. **PARSED:** 304 bars, 4 movements, separate parts for both flutes and gamba. The cleanest Bach file found.
 - **Work:** medium. Our own keyboard, or none; compare with the old Bach edition.
 
-**17. J. S. Bach (d. 1750), Sonata in E BWV 1035** · level 5
+**17. J. S. Bach (d. 1750), Sonata in E BWV 1035** · level 5 · **DONE**, flute, harpsichord and cello from the old Peters edition (plate 7791)
 - PDMX `ex72PQ`. **PARSED:** 379 bars (repeats probably written out), 4 movements.
 - **Caution:** flute and keyboard are merged in one harp track, and the keyboard is probably a modern realisation. Extract flute and bass only.
 - **Work:** medium-high.
@@ -148,7 +148,7 @@ Research of 2026-12-26. Nothing in the repository was changed.
 - The famous Siciliana, inside the complete work. PDMX `SFEDKv`. **PARSED:** 247 bars, 3 movements, two tracks. The keyboard part is original here, not a realisation.
 - **Work:** medium.
 
-**19. J. S. Bach (d. 1750), Sonata in E minor BWV 1034** · level 5
+**19. J. S. Bach (d. 1750), Sonata in E minor BWV 1034** · level 5 · **DONE**, like no. 17, and BWV 1033 with them
 - PDMX `bWzRQc`. **PARSED:** 332 bars, 4 movements. Same caution as no. 17.
 
 **20. Godard (d. 1895\*), Suite de trois morceaux op. 116** · level 5 (Idylle about 4)

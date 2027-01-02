@@ -1,0 +1,19 @@
+% The keyboard part and the bass: the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7791. The cello is the bass line, as the titles of the manuscripts ask for.
+M:6/8
+L:1/16
+K:C#m
+V:rh harpsichord
+!mp!z12 |: [CEG]4[CEG]2 [CEG]4[CEG]2 | F2G2^B2 c4G2 & C4G2 G2E2D2 | F2G2G2 G4G2 & C4C2 D2E2F2 | G4c2 d2[ce]2[cf]2 & E4G2 G4A2 | f4e2 d4[DG^B]2 & ^B3dc2 x6 & G4G2 G4x2 | [CGB]4[FB]2 G4c2 & x6 ^E2=E2x2 |
+e4d2 [Fc]4[EF^A]2 & ^A3cB2 x6 & F4F2 x6 | [FB]4[EA]2 [DFA]4[FB]2 | !<(!B2e2c2 [EGB]4[FAB]2 & [EG]4E2 x6 | !<)!!mf![E=Gc]4[EGc]2 [E^Ac]4[FA]2 | !mp!B4G2 [GBe]4[ABd]2 & [FA]2[EG]2E2 x6 |[1 [GBe]6- [GBe]4z2 :|[2 [GBe]6- [GBe]4[EGB]2 |]|:
+[EGB]4[EGB]2 [EGB]4[EG]2 | A2B2d2 e4=d2 & E4B2 E2F2G2 | c2=d2[d^e]2 [cg]4[CGB]2 & G4G2 ^E4x2 | [CFA]4[FA]2 [FA]4[Fc]2 | !<(![=DB]4[E=G^A]2 [DB]4[DFB]2 & F2=G2x2 F2^E2x2 | [=DGB]4[DFB]2 [D^EG]4[EG=d]2 | !<)!!mf!c2B2c2 =d2c2[Gc^e]2 & F4F2 F4x2 | [Acf]4[FB]2 [Fc]4!mp![^EGc]2 |
+[FAc]4[GB]2 [FA]4[Cc]2 | [FB]4[DFB]2 [B,EB]4F2 | [DG]4[DG]2 [CEG]4[EGc]2 | [CFc]4[DF^B]2 [CFc]4[FA]2 | !<(![DF]4[DF]2 [DF]4[DF^B]2 | !<)![Gc]4[G^B]2 [Ec]2[FA]2[Ac]2 & C2E2D2 C4C2 | !mp!G2^B2c2 [FA]2G2G2 & [DF]4[EG]2 C4D2 |[1 [CEG]6- [CEG]4[EGB]2 :|[2 [CEG]6- [CEG]4z2 |]
+V:lh harpsichord clef=bass
+z12 |: [C,,C,]4z2 z4G,2 | C,3E,D,2 E,2F,2G,2 | {F,}A,2G,4- G,4^B,,2 | C,F,E,D,E,C, F,,^B,,C,E,D,2 | G,,6- G,,4G,2 | C3B,=D2 CB,^A,G,A,C |
+ F,6- F,4F,,2 | B,,3A,,C,2 B,,A,,G,,F,,E,,D,, | E,,2C,2A,,2 B,,4B,2 | ^A,B,CDEC F,4E,2 | D,2G,2E,2 B,4B,,2 |[1 E,3B,,G,,2 E,,4z2 :|[2 E,3B,,G,,2 E,,4z2 |]|: z8z2B,2 | E,3G,F,2 G,2A,2B,2 | {A,}C2B,4- B,4^E,2 | F,G,A,E,=D,C, D,F,A,C,B,,A,, | B,,3=D,C,2 D,2B,2z2 | ^E,3F,G,2 B,,2E,2z2 |
+ A,,2=D,2C,2 B,,2C,2C,,2 | F,,3A,,G,,2 A,,2B,,2C,2 | F,,6- F,,4A,,2 | B,,3G,,A,,2 G,,2A,,B,,C,D, | E,F,^B,,4 C,4G,2 | A,3B,G,2 A,G,F,E,D,C, |
+ D,E,F,G,A,F, ^B,,C,D,E,F,D, | E,2F,2G,2 A,2F,2D,2 | ^B,,2G,,2C,2 F,2G,2G,,2 |[1 C,3E,G,2 C4z2 :|[2 C,3E,G,2 C4z2 |]
+V:vc vc clef=bass w=0.8
+z12 |: C,4z2 z4G,2 | C,3E,D,2 E,2F,2G,2 | {F,}A,2G,4- G,4^B,,2 | C,F,E,D,E,C, F,,^B,,C,E,D,2 | G,,6- G,,4G,2 | C3B,=D2 CB,^A,G,A,C |
+ F,6- F,4F,,2 | B,,3A,,C,2 B,,A,,G,,F,,E,,D,, | E,,2C,2A,,2 B,,4B,2 | ^A,B,CDEC F,4E,2 | D,2G,2E,2 B,4B,,2 |[1 E,3B,,G,,2 E,,4z2 :|[2 E,3B,,G,,2 E,,4z2 |]|: z8z2B,2 | E,3G,F,2 G,2A,2B,2 | {A,}C2B,4- B,4^E,2 | F,G,A,E,=D,C, D,F,A,C,B,,A,, | B,,3=D,C,2 D,2B,2z2 | ^E,3F,G,2 B,,2E,2z2 |
+ A,,2=D,2C,2 B,,2C,2C,,2 | F,,3A,,G,,2 A,,2B,,2C,2 | F,,6- F,,4A,,2 | B,,3G,,A,,2 G,,2A,,B,,C,D, | E,F,^B,,4 C,4G,2 | A,3B,G,2 A,G,F,E,D,C, |
+ D,E,F,G,A,F, ^B,,C,D,E,F,D, | E,2F,2G,2 A,2F,2D,2 | ^B,,2G,,2C,2 F,2G,2G,,2 |[1 C,3E,G,2 C4z2 :|[2 C,3E,G,2 C4z2 |]

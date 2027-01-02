@@ -1,0 +1,22 @@
+% The keyboard part and the bass: the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7791. The cello is the bass line, as the title of the manuscript asks for.
+M:4/4
+L:1/16
+K:Am
+V:rh harpsichord
+!p!R[EAc]8 B8 & z8 A4 ^G4 & z8 E8 | A2E2 ^F2^G2 A2Bc d2c2 & E4 A,2B,2 C2DE =F2E2 | B4 c6 d2 c2B2 & D4 E2FG A2F2 D2G2 |
+!mp!R[Gce]8 d8 & z8 c4 B4 & z8 G8 | c2G2 A2B2 c8- & G4 C2D2 G,2ED C2E2 | c4 B4 A6 BA & A,2^FE D4 E4 D4 |
+G4 B6 ^c2 d4 & D4 G6 G2 A2G2 & z12 D4 | !p!d4 [A^c]4 !mp!d8 & E8 F2G2 A2F2 | =B4 E4 A4 B4 & E2D2 C2B,C D6 [DE]2 |
+!p!c4- c/B/A/^G/Ad B8 & [CE]2CD E2F2 [B,A]4 [E^G]4 | A2E2 ^F2^G2 A2Bc d2c2 & E4 A,2B,2 C2DE =F2E2 | B4 cC/D/E/F/G A4 A4 & D4 C2B,2 A,4- A,EFD |
+!mp!^G4 A8 !end:.8!^G4 & B,4 C4 B,2A,2 [B,E]4 | !p!HR[CEA]16 |]
+V:lh harpsichord clef=bass
+A,,2B,,2 C,2D,2 E,2F,2 E,2D,2 | C,6B,,2 A,,2A,2 D,2E,F, | G,2G,,2 C,2D,E, F,2D,2 G,2G,,2 |
+C,2D,2 E,2F,2 G,2A,2 G,2F,2 | E,6D,2 C,2CB, A,2G,2 | ^F,2D,2 G,4- G,2F,E, F,2D,2 |
+G,2G,,2 G,2=F,2 E,4 F,2_B,2 | A,2G,2 A,2A,,2 D,2E,2 F,2G,2 | A,2A,,2 A,2G,2 ^F,2E,F, ^G,2F,G, |
+A,2A,,B,, C,2D,2 E,2F,2 E,2D,2 | C,6B,,2 A,,2A,2 D,2E,F, | G,2G,,2 C,2D,E, F,E,D,C, B,,C,D,B,, |
+E,8 E,,8 | HA,,16 |]
+V:vc vc clef=bass w=0.8
+A,,2B,,2 C,2D,2 E,2F,2 E,2D,2 | C,6B,,2 A,,2A,2 D,2E,F, | G,2G,,2 C,2D,E, F,2D,2 G,2G,,2 |
+C,2D,2 E,2F,2 G,2A,2 G,2F,2 | E,6D,2 C,2CB, A,2G,2 | ^F,2D,2 G,4- G,2F,E, F,2D,2 |
+G,2G,,2 G,2=F,2 E,4 F,2_B,2 | A,2G,2 A,2A,,2 D,2E,2 F,2G,2 | A,2A,,2 A,2G,2 ^F,2E,F, ^G,2F,G, |
+A,2A,,B,, C,2D,2 E,2F,2 E,2D,2 | C,6B,,2 A,,2A,2 D,2E,F, | G,2G,,2 C,2D,E, F,E,D,C, B,,C,D,B,, |
+E,8 E,,8 | HA,,16 |]

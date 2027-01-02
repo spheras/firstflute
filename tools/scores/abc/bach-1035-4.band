@@ -1,0 +1,32 @@
+% The keyboard part and the bass: the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7791. The cello is the bass line, as the titles of the manuscripts ask for.
+M:3/4
+L:1/16
+K:E
+V:rh harpsichord
+!mp!z6 G2E2F2 & x8 E4 |: G4 z2 B2A2G2 & E4 x2 B,4B,2 | F4 z2 A4F2 & B,4 x2 E2D2F2 | [B,E]4 z2 [EG]2[GB]2[EG]2 | TF2EF D2!mf!d2B2d2 & x6 F2B4 | f6 g2a4- & c2B2 c6f2 | a2f2 b6 a2 & B6c2 d2[Bf]2 |
+g3a Tf7e & [Be]4[ce]4[Bd]4 | [GBe]6 !mp!G2E2F2 & x8 E4 | G4 z2 B2A2G2 & E4 x2 B,4B,2 | F4 z2 A4F2 & B,4 x2 E2D2F2 | [B,E]4 z2 [EG]2[GB]2[EG]2 | TF2EF D2z6 | z6 B2A2F2 & x6 B,2C2D2 |
+E4 z8 & B,4 x8 | z6 B2B2^AG & x6 F2D2^E2 | F4 z2 ^AG FGAB & C4 x2 C4F2 | !<(!G4 z2 GF GEFG & E4 x8 | [CE]4 z2 cB c^ABc & x6 E2- EFG^A | BFEF GEDE CDEC & D2 x10 |
+!<)!!mf![B,EB]4- [B,EB]B^AB GBEB | [DFB]4- [DFB]B^AB FBDB | [CGB]4- [CGB]^AGF EAcA | e^ABd G2A2[GB]2[Fc]2 | [Fd]4 z2 [CF]2[DG]2[E^A]2 | [FB]4 z6 [Bd]2 | [GBe]4[FBd]4[F^Ac]4 |[1 [DFB]6 !mp!G2E2F2 & x8 E4 :|[2 [DFB]6 !mf!d2B2c2 & x8 B4 |]|:
+d4 z2 B2F2B2 & B4 x2 D4F2 | B4 z2 e4=d2 & G4 x2 G4E2 | c2c2B2c2=d2f2 & A2F2G2A2B2=d2 | ^e2d2e2f2g2e2 & G6 x2 c4- | !mp!f2[Cc]2 [FA]4 [=DFB]4 & c2 x10 | [B,EB]2B2 [EG]4 [CEA]4 | [DF]2A2 [DF]4 [^B,DG]4 | !<(![G,CE]2[Gc]2 [Acd]4 [Gc^e]4 |
+f4g4[fa]2[eg]2 & c8 x4 & F4 ^E2G2c4 | f6g2d4 & d8 x4 & c4^B4[FG]4 | !<)!!mf![EGc]4 [cf]2[Ad]2[Gc]2[FG^B]2 | [EGc]6 z6 | !mp!z6 c2B2G2 & x6 F4^E2 | F4 z8 & C4 x8 | z6 B2A2F2 & x6 E4D2 | G4 z2 E4G2 & E4 x2 B,4E2 | AGAB c2E2- EAFA- & E4 x8 |
+AFGA B2E2- EDEG- | !<(!GEFG F2B,2 CFDF | B,2A4c2F2A2 & x2DE F2D2F2[DF]2 | [EG]2e4c2B2B2 & x2[EG]2[EA]2E2E2F2 | !<)!!mf![EGB]6 GE AEBE | [EA]6 GB FBEB | EDFE GFAG BDEF | E2G2F2[EA]2[EG]2[DF]2 | [B,E]2[EFc]2 [EGB]4 [ABd]4 |[1 [GBe]6 d2B2c2 & x8 B4 :|[2 [GBe]6 z6 |]
+V:lh harpsichord clef=bass
+z8 E,,4 |: E,4z2G,2 F,2E,2 | D,4z2E,2 F,2D,2 | E,4z2B,,2 E,2G,2 | B,4z2B,,C, D,E,F,G, | A,B,A,G, A,CB,C F,A,G,A, | D,E,D,C, D,F,E,F, B,,D,C,D, |
+ G,,2E,2 A,,2F,2 B,,2D,2 | E,2B,,2 E,,2z6 | E,4z2G,2 F,2E,2 | D,4z2E,2 F,2D,2 | E,4z2B,,2 E,2G,2 | B,4 B,,4z4 |
+ z6G,2 F,2B,2 | E,4z8 | z6D,2 G,2C,2 | F,4z2F,2 E,2D,2 | C,2CB, C2D2 E2z2 | z2C,B,, C,2G,,2 ^A,,2F,,2 |
+ B,,2z2 E,,2z2 F,,2z2 | G,,4z2G,2 E,2C,2 | F,,4z2F,2 D,2B,,2 | E,,4z2E,2 C,2^A,,2 | D,,2D,2 E,2F,2 G,2^A,2 | B,2F,2 G,2^A,2 B,2C2 |
+ D2B,,2 C,2D,2 E,2F,2 | G,2E,2 F,4 F,,4 |[1 B,,6z2 E,,4 :|[2 B,,6z2 B,4 |]|: D,4z2F,2 B,,2D,2 | E,,4z2B,2 E,2G,2 | A,,2=D,2z2C,2z2B,,2 | C,4z2D,2 ^E,2C,2 | F,2A,2z2B,,2z2=D,2 | E,2G,2z2A,,2z2C,2 |
+ D,2F,2z2G,,2z2^B,,2 | C,2E,2z2F,,2z2G,,2 | z2A,,2 C,2^E,2 F,2G,2 | A,2D,2z2F,2z2^B,,2 | C,2E,,2 A,,2F,,2 G,,2G,2 | C,2G,2 C2z6 |
+ z6A,2 G,2C2 | F,4z8 | z6G,2 F,2B,2 | E,4z2B,,2 G,,2E,,2 | A,,4z2B,,2 C,2D,2 | G,,4z2A,,2 B,,2C,2 |
+ F,,4z2G,,2 A,,2A,2- | A,2F,G,/A,/ D,2F,2 D,2B,,2 | E,2G,,2 C,2A,,2 B,,2B,2 | G,2B,G, E,2E,,2 F,,2G,,2 | z2A,,2 A,2B,2 A,2G,2 | F,2z2 D,2z2 B,,2z2 |
+ E,2E2 D2C2 B,2A,2 | G,2A,2 B,4 B,,4 |[1 E,,6z2 B,4 :|[2 E,,6z6 |]
+V:vc vc clef=bass w=0.8
+z8 E,,4 |: E,4z2G,2 F,2E,2 | D,4z2E,2 F,2D,2 | E,4z2B,,2 E,2G,2 | B,4z2B,,C, D,E,F,G, | A,B,A,G, A,CB,C F,A,G,A, | D,E,D,C, D,F,E,F, B,,D,C,D, |
+ G,,2E,2 A,,2F,2 B,,2D,2 | E,2B,,2 E,,2z6 | E,4z2G,2 F,2E,2 | D,4z2E,2 F,2D,2 | E,4z2B,,2 E,2G,2 | B,4 B,,4z4 |
+ z6G,2 F,2B,2 | E,4z8 | z6D,2 G,2C,2 | F,4z2F,2 E,2D,2 | C,2CB, C2D2 E2z2 | z2C,B,, C,2G,,2 ^A,,2F,,2 |
+ B,,2z2 E,,2z2 F,,2z2 | G,,4z2G,2 E,2C,2 | F,,4z2F,2 D,2B,,2 | E,,4z2E,2 C,2^A,,2 | D,,2D,2 E,2F,2 G,2^A,2 | B,2F,2 G,2^A,2 B,2C2 |
+ D2B,,2 C,2D,2 E,2F,2 | G,2E,2 F,4 F,,4 |[1 B,,6z2 E,,4 :|[2 B,,6z2 B,4 |]|: D,4z2F,2 B,,2D,2 | E,,4z2B,2 E,2G,2 | A,,2=D,2z2C,2z2B,,2 | C,4z2D,2 ^E,2C,2 | F,2A,2z2B,,2z2=D,2 | E,2G,2z2A,,2z2C,2 |
+ D,2F,2z2G,,2z2^B,,2 | C,2E,2z2F,,2z2G,,2 | z2A,,2 C,2^E,2 F,2G,2 | A,2D,2z2F,2z2^B,,2 | C,2E,,2 A,,2F,,2 G,,2G,2 | C,2G,2 C2z6 |
+ z6A,2 G,2C2 | F,4z8 | z6G,2 F,2B,2 | E,4z2B,,2 G,,2E,,2 | A,,4z2B,,2 C,2D,2 | G,,4z2A,,2 B,,2C,2 |
+ F,,4z2G,,2 A,,2A,2- | A,2F,G,/A,/ D,2F,2 D,2B,,2 | E,2G,,2 C,2A,,2 B,,2B,2 | G,2B,G, E,2E,,2 F,,2G,,2 | z2A,,2 A,2B,2 A,2G,2 | F,2z2 D,2z2 B,,2z2 |
+ E,2E2 D2C2 B,2A,2 | G,2A,2 B,4 B,,4 |[1 E,,6z2 B,4 :|[2 E,,6z6 |]

@@ -1,0 +1,18 @@
+% The keyboard part and the bass: the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7791. The cello is the bass line, as the title of the manuscript asks for.
+M:4/4
+L:1/16
+K:C
+V:rh harpsichord
+!mp!zEDC B,2G2 AFED C2A2 & G,4 z2B,2 A,4 z2C2 | cAGA D2G2 G4 zGFE & C4 G,2DB, C4 z4 | c4- cAGA D4- D_BAB & F4 z2C2 z4 z2G2 |
+E4 F4 E4 A4 & E4 A,2D2 D4 ^C2=B,C | FGAF D2_B2- BGFE C2AG & D3=C _B,3A, G,4 z2A,2 | FEDC _B,2G2 F4 z2FG & G,6 [_B,C]2 [A,C]4 z2A,2 |
+!<(!AGFE D2GA BAGF E2AB & D4 z2=B,2 E3D C2C2 | cBAG F2f2 eBc2- c_BAF & F4 z2A,=B, CDEC F2CD | !<)!!mf!E4 z2gf edc=B AGA2 & EFG2- G2DB, C4- CB,A,D |
+!f!!to:.85![EG]6 [B,DG]2 !t:108!!at![CEG]4 z2[CEG]2 | [CFA]4 [DFB]4 [EGc]4 z2[EGc]2 | [Gce]4 [Acf]4 [Gce]4 z2[ceg]2 |
+[cfa]4 [Acf]4 [FAd]4 z2[dfa]2 | [dfb]4 [Bdg]4 [Gce]4 z2[eg]2 | [egc']4 z4 zcGc ecGc | E_BGB eBGB FcAc fcAc |
+FcAc CAFA EcGc ecGc | EcGc CGEG DBFB dBFB | DBFB B,FDF [G,CE]4 zGAB | cBAG edcB [Gce]4 zcde | fedc agfe fedc dc=BA | [DFB]4 z2[FBd]2 [EGc]4 z2[EG]2 |
+[CEA]4 z2[EAc]2 [DFB]4 z2[DF]2 | [B,DG]4 z2[DFB]2 [EGc]4 z2[EGc]2 | !to:.7![CEA]4 [B,EG]4 !t:50!!at![A,D^F]4 [G,DG-]4 | [EG]4 [D^F]4 HG8 & [A,C]8 [B,D]8 |]
+V:lh harpsichord clef=bass
+C,4 G,4 D,4 A,4 | F,4 G,4 C,4 C4 | A,4 F,4 _B,4 G,4 | A,4 D,4 A,4 A,,4 | D,4 G,4 C,4 F,4 | _B,,4 C,4 F,,4 F,4 |
+D,4 G,4 E,4 A,4 | F,4 D,4 A,4 F,4 | C4 G,4 A,4 F,4 | G,4 G,,4 [C,,-C,-]8 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,-C,-]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,C,]16 | [C,,-C,-]16 | [C,,-C,-]8 [C,,C,]4 [B,,,B,,]4 | [A,,,A,,]8 H[G,,,G,,]8 |]
+V:vc vc clef=bass w=0.8
+C,4 G,4 D,4 A,4 | F,4 G,4 C,4 C4 | A,4 F,4 _B,4 G,4 | A,4 D,4 A,4 A,,4 | D,4 G,4 C,4 F,4 | _B,,4 C,4 F,,4 F,4 |
+D,4 G,4 E,4 A,4 | F,4 D,4 A,4 F,4 | C4 G,4 A,4 F,4 | G,4 G,,4 C,8- | C,16 | C,16 | C,16 | C,16 | C,16- | C,16 | C,16 | C,16 | C,16 | C,16 | C,16 | C,16 | C,16 | C,16- | C,8- C,4 B,,4 | A,,8 HG,,8 |]
