@@ -1,0 +1,30 @@
+% The keyboard part, written out by the composer: the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790. Nothing is added: where the right hand rests, it rests.
+M:4/4
+L:1/16
+K:Eb
+V:rh harpsichord
+!mf!zB,EG BGAF GEGe BGAF | GEGB cAec BB,EG BGeG | AB,DF AFfA GETE2 GEBG | cef/e/d/e/ BeGB Aef/e/d/e/ GeEG | FccB AGFE !mp!DFA2- AFGE | DFA2- AFGE DB,FD AFdA |
+!mf!fda2- a/g/f/e/d/c/B/A/ GecA G2TF2 | E/g/f/e/d/c/B/A/ G/e/d/c/B/A/G/F/ E/G/F/E/D/C/B,/A,/ G,/E/D/C/B,/A,/G,/F,/ | z16 | z16 | z8 !mf!zB,EG BGAF | GEGe BGAF GFE2z4 |
+z16 | !mf!zFBd fdec dBdb fdec | !mp!dFBF dBfd gagf edcB | =ACFC AFcA fgfe dcB=A | GB,EB, GEBG efed cB=AG | F2c2f4 z2F2f4 |
+!mf!z2F2c2=A2 Bfbf dBfd | egbg eBge f=abf dB_af | gfef efde cBcd cdBc | =Ace2- ecdB Ace2- ecdB | =AGFG ABcd edcd egfe | dfge fbec d2B4=A2 |
+B=ABcd2c2 B4TA4 | BFBd fdec dBdb fdec | dBdf gebg fFBF dBfd | eF=Ac ecc'e dBTB2 dBfd | gbc'/b/=a/b/ fbdf ebc'/b/=a/b/ dbBd | cggf edcB =AccB AGFE |
+D/B,/C/D/E/F/G/=A/ Bbge dBfB Tc4 | B4z12 | z16 | z8 !mf!zFBd fdec | dBdb fdec d/F/G/=A/B/c/d/e/ fdB_A | G4z12 |
+z16 | z8 !mf!zB,EG BGAF | GEGe BGAF !mp!G2GF GABc | _d2B4B2 A2cBc2ec | _dcBA GBAG A4z4 | zGc=B cd=ef g2_B4B2 |
+Acf=e fcaf gfed cBAG | Acf=e fgaf dBf_e dcBA | GBed efge cAed cBAG | FAdc defd =BGdc B=AGF | EG_AF GcFD E2c4=B2 | !mf!cagfe2d2 c4T=B4 |
+c4z12 | z16 | z16 | z16 | !mf!zB,EG BGAF GEGe BGAF | GEGB cAec BEGE BGeG |
+AB,DF AFfA GETE2 GEBE | !mp!cEAE cAec abag fedc | BDGD BGdB gagf edcB | ACFC AFcA fgfe dcBA | GFGA BAGB A2e_d cBAG | F2B2b4 z2B2b4 |
+z2B2f2d2 !mf!eBeB GEBG | Acec AEcA B=deB GE_dB | c=ded cBAG ABcB AGFE | DFA2- AFGE DFA2- AFGE | DCDEF2de fedc BAGF | E2E4D2 EBcA BeAF |
+GFGAB2A2 G4TF4 | GBcA BeAF G2E4D2 | Ebag fedc Bgfe dcBA | Gedc BAGF E4TD4 | HE8z8 |]
+V:lh harpsichord clef=bass
+E,2E,,2G,,2B,,2 E,2E,,2G,,2B,,2 | E,2E,2E,2E,2 E,2E,,2E,,2E,,2 | B,,2B,,2B,,2B,,2 E,2E,,2z2E,2 | A,,2A,2G,2G,,2 F,,2F,2E,2E,,2 | A,,2A,,2A,,2A,,2 B,,2B,2B,2B,,2 | B,,2B,2B,2B,,2 B,,4z4 |
+z2B,,2C,2D,2 E,2A,2B,2B,,2 | E,4z12 | !mp!E,4A,4 B,2C2C2A,2 | G,2E,2F,2B,2 E,2F,2G,2A,2 | G,2E,2F,2B,,2 E,2E,,2G,,2B,,2 | E,2E,,2G,,2B,,2 !mp!E,2E,2E,2E,2 |
+D,2D,2D,2D,2 C,2B,,2=A,,2F,,2 | !mf!B,,4D,2F,2 B,2B,,2D,2F,2 | !mp!B,2B,2B,2B,2 E,2E,2E,2E,2 | F,2F,2F,2F,2 D,2D,2D,2D,2 | E,2E,2E,2E,2 C,2C,2C,2C,2 | !<(!F,4z2E,2 D,4z2B,,2 |
+!<)!!mf!=A,,4z2F,,2 B,,4z2_A,2 | G,4z2E,2 D,4z2B,,2 | E,2E,2E,2E,2E,2E,2E,2E,2 | F,2F,,2=A,,2B,,2 F,2F,,2A,,2B,,2 | F,2F,,2z4 z2F,,2F,,2F,,2 | B,,2E,2D,2C,2 B,,2E,2D,2C,2 |
+B,,4z2E,2 F,2E,2F,2F,,2 | B,,4D,2F,2 B,2B,,2D,2F,2 | B,2B,2B,2B,2 B,2B,,2B,,2B,,2 | F,2F,,2F,,2F,,2 B,,2B,,2B,,2B,,2 | E,2E2D2D,2 C,2C2B,2B,,2 | E,4C,2E,2 F,4F,,2=A,,2 |
+B,,2C,2D,2E,2 F,4F,,4 | !mp!B,,4E,4 F,2G,2G,2E,2 | D,2B,,2C,2F,,2 B,,2C,2D,2E,2 | D,2B,,2C,2F,,2 !mf!B,,4D,2F,2 | B,2B,,2D,2F,2 B,2B,2D,2D,2 | !mp!E,4A,4 B,2C2C2A,2 |
+G,2E,2F,2B,2 E,2F,2G,2A,2 | G,2E,2F,2B,,2 E,2E,,2G,,2B,,2 | E,2E,,2G,,2B,,2 E,2E,,2z4 | !mp!zE,G,B, EB,G,E, A,2A,,2A,,2A,,2 | E,2E,,2E,,2E,,2 A,,2A,,2B,,2B,,2 | C,4z4 zC,=E,G, CG,E,C, |
+F,2F,,2F,,2F,,2 C,2C,2C,2C,2 | F,2F,,2z2F,2 B,,2B,,2B,,2B,,2 | E,2E,,2z2E,2 A,,2A,,2A,,2A,,2 | D,2D,,2z2D,2 G,,2G,,2G,,2G,,2 | !<(!C,2F,2E,2D,2 C,2F,2E,2D,2 | !<)!!mf!C,4z2F,2 G,2F,2G,2G,,2 |
+!mp!C,2E,D, E,C,D,=E, F,2F,2G,2=A,2 | B,2D,C, D,B,,C,D, E,2E,2F,2G,2 | !<(!A,2F,2z2=A,2 B,2G,2z2=B,2 | C2_A,_B,C2A,2 B,2B,,2C,2D,2 | !<)!!mf!E,2E,,2G,,2B,,2 E,2E,,2G,,2B,,2 | E,2E,2E,2E,2 E,2E,,2E,,2E,,2 |
+B,,2B,,2B,,2B,,2 E,2E,,2z2G,2 | !mp!A,2A,2A,2A,2 F,2F,2F,2F,2 | G,2G,2G,2G,2 E,2E,2E,2E,2 | F,2F,2F,2F,2 D,2D,2D,2D,2 | E,2E,,2E,,2E,,2 A,,2A,2A,2A,2 | !<(!B,4z2A,2 G,4z2E,2 |
+D,4z2B,,2 !<)!!mf!E,4z2_D,2 | C,4z2A,,2 G,,4z2E,,2 | A,,2A,,2A,,2A,,2A,,2A,,2A,,2A,,2 | B,,4D,2E,2 B,,4D,2E,2 | B,,4z4 z2B,2B,,2B,2 | E,2A,2G,2F,2 E,2A,2G,2F,2 |
+E,4z2A,2 B,2A,2B,2B,,2 | E,2A,2G,2F,2 E,2A,2G,2F,2 | E,4z12 | E,,2F,,2G,,2A,,2 B,,4B,,4 | HE,,8z8 |]

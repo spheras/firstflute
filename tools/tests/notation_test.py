@@ -71,6 +71,8 @@ for meter in ((2, 4), (3, 4), (4, 4), (2, 2), (3, 8), (6, 8), (9, 8), (12, 8)):
 assert (
     tidy.rests(F(0), F(5, 2), (6, 8)) == [F(3, 2), 1]
     and tidy.rests(F(1), F(1), (6, 8)) == [F(1, 2), F(1, 2)]
+    and tidy.rests(F(0), F(5, 4), (12, 16)) == [F(3, 4), F(1, 2)]  # once written as a crotchet, over the second pulse
+    and tidy.rests(F(1, 4), F(1, 2), (12, 16)) == [F(1, 4), F(1, 4)]
     and tidy.lengths(F(0), F(5, 2), (6, 8)) == [F(3, 2), 1]
     and tidy.lengths(F(1, 2), F(1), (4, 4)) == [1]
 )

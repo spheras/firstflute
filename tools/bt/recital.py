@@ -396,6 +396,138 @@ LIST += [
     ),
 ]
 
+#: the sonata whose autograph was kept: it has an edition of its own, free
+AUTOGRAPH = dict(
+    PETERS,
+    rights="Work in the public domain. Flute and harpsichord from the edition that Urs Metzger made from the autograph and gave to the public domain (Mutopia 2005/12/28-645), converted for this app.",
+)
+LIST += [
+    dict(
+        AUTOGRAPH,
+        id="bach-1030-1",
+        abc="bach-1030-1",
+        title="Sonata in B minor · 1",
+        subtitle="BWV 1030 · Andante",
+        key="b",
+        bpm=61,
+        beat=1,
+        palette=("#2b1d3a", "#c48b5a", "#f3e7da"),
+        ambience="stars",
+        about="The greatest sonata that was ever written for the flute, some say, and this is its longest movement. The tune leans on the second note, the long one, and sighs on the three quick ones. Flute and harpsichord carry the same ideas from hand to hand, so when you hear yours on the other side, play softer. A piece to live with: eight bars at a time.",
+    ),
+    dict(
+        AUTOGRAPH,
+        id="bach-1030-2",
+        abc="bach-1030-2",
+        title="Sonata in B minor · 2",
+        subtitle="BWV 1030 · Largo e dolce",
+        key="D",
+        bpm=25,
+        beat=0.5,
+        palette=("#2b1d3a", "#c48b5a", "#f3e7da"),
+        ambience="stars",
+        about="An aria in D major, tender and full of ornaments that Bach wrote out note by note. Count in quavers, six to a bar, and keep them still, for the fast notes are decoration. The harpsichord plays full chords here, as a lute would. Each half is played twice.",
+    ),
+    dict(
+        AUTOGRAPH,
+        id="bach-1030-3",
+        abc="bach-1030-3",
+        title="Sonata in B minor · 3",
+        subtitle="BWV 1030 · Presto",
+        key="b",
+        bpm=219,
+        beat=2,
+        palette=("#2b1d3a", "#c48b5a", "#f3e7da"),
+        ambience="stars",
+        about="A fugue for three voices: you begin, the left hand answers and the right hand comes in eight bars later with the same subject. Two beats to a bar. Lean on each leap upwards and let it fall. It stops on a chord that asks a question, and the gigue is the answer.",
+    ),
+    dict(
+        AUTOGRAPH,
+        id="bach-1030-4",
+        abc="bach-1030-4",
+        title="Sonata in B minor · 4",
+        subtitle="BWV 1030 · Allegro",
+        key="b",
+        bpm=86,
+        beat=0.75,
+        palette=("#2b1d3a", "#c48b5a", "#f3e7da"),
+        ambience="stars",
+        about="The gigue that follows the Presto without a pause, with its accents always before the beat. Learn it slowly, saying the four beats of each bar aloud, and put the tied notes against them. Each half is played twice.",
+    ),
+]
+
+#: the sonatas of the first volume: the harpsichord is not a bass with chords but two voices, written out
+WRITTEN = dict(
+    PETERS,
+    rights="Work in the public domain. Flute and harpsichord copied note by note for this app from the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790 (University of Toronto, in the Internet Archive).",
+)
+LIST += [
+    dict(
+        WRITTEN,
+        id="bach-1031-1",
+        abc="bach-1031-1",
+        title="Sonata in E flat · 1",
+        subtitle="BWV 1031 · Allegro moderato",
+        key="Eb",
+        bpm=78,
+        palette=("#123c3a", "#d9a441", "#f6eed8"),
+        ambience="petals",
+        about="The harpsichord opens alone for eight bars with a tune of its own, and you answer with a quite different one, broad and calm. Afterwards the two talk as equals: when its right hand runs, you accompany. Count the eight bars and come in as if you had been singing all the time.",
+    ),
+    dict(
+        WRITTEN,
+        id="bach-1031-2",
+        abc="bach-1031-2",
+        title="Sonata in E flat · 2",
+        subtitle="BWV 1031 · Siciliano",
+        key="g",
+        bpm=43,
+        beat=1.5,
+        palette=("#123c3a", "#d9a441", "#f6eed8"),
+        ambience="petals",
+        about="The famous Siciliano, one of the best-loved melodies for the flute, and it asks for no speed at all. The harpsichord rocks without stopping and you float above it: one long breath for every two bars. The dot of the first beat is a sway, never a limp.",
+    ),
+    dict(
+        WRITTEN,
+        id="bach-1031-3",
+        abc="bach-1031-3",
+        title="Sonata in E flat · 3",
+        subtitle="BWV 1031 · Allegro",
+        key="Eb",
+        bpm=94,
+        beat=1.5,
+        palette=("#123c3a", "#d9a441", "#f6eed8"),
+        ambience="petals",
+        about="A race between two: what the harpsichord says, you repeat, and the other way round, with one beat to a bar. In the long trills the harpsichord has the tune, so hold them softly and listen. Both halves are played twice.",
+    ),
+    dict(
+        WRITTEN,
+        id="bach-1032-2",
+        abc="bach-1032-2",
+        title="Sonata in A · 2",
+        subtitle="BWV 1032 · Largo e dolce",
+        key="a",
+        bpm=36,
+        beat=0.5,
+        palette=("#3a2418", "#e0a95c", "#f8eedd"),
+        ambience="stars",
+        about="The slow movement, in A minor, and a real conversation: the right hand of the harpsichord begins with you, and then you take turns with the same sighs. Count six quavers in each bar and keep them still. The long notes are not a rest: while you hold yours, the harpsichord is saying what you have just said.",
+    ),
+    dict(
+        WRITTEN,
+        id="bach-1032-3",
+        abc="bach-1032-3",
+        title="Sonata in A · 3",
+        subtitle="BWV 1032 · Allegro",
+        key="A",
+        bpm=88,
+        beat=1.5,
+        palette=("#3a2418", "#e0a95c", "#f8eedd"),
+        ambience="petals",
+        about="A dance with one beat to a bar that never stops to rest. The harpsichord plays the subject alone for eight bars; you answer with it a fifth higher, and from there it goes from one to the other until the two play it together, near the end. Learn the subject well and you have half of the movement.",
+    ),
+]
+
 
 @dataclass
 class Hit:

@@ -39,6 +39,8 @@ LONG_SLUR = 6  # bars
 EXCUSED = {  # (id, rule): why
     ("rey-montana", "pulse"): "it goes faster and faster until the end: that is the piece",
     ("telemann-fantasia-4-1", "beat"): "slow, with demisemiquavers: quavers are counted",
+    ("bach-1030-2", "beat"): "slow, with demisemiquavers: quavers are counted",
+    ("bach-1032-2", "beat"): "slow: quavers are counted",
     ("telemann-fantasia-7-1", "beat"): "slow and solemn: quavers are counted, and they fit its 3/8 as well",
     ("telemann-fantasia-9-3", "beat"): "after four bars in 3/2 it is all in 2/4",
     ("telemann-fantasia-11-3", "beat"): "a gigue in 6/4: two dotted minims in a bar",

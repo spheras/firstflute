@@ -33,7 +33,14 @@ def rests(t, d, meter):
     six = p == F(3, 2)
     while d > 0:
         o = t % p
-        if six:
+        if p == F(3, 4):  # 6/16, 9/16, 12/16
+            x = next(
+                (b for b in (p, F(1, 2), F(1, 4), F(1, 8), F(1, 16)) if o % b == 0 and b <= min(d, p - o)),
+                None,
+            )
+            if x is None:
+                return None
+        elif six:
             x = (
                 3
                 if meter[0] == 12 and t % 3 == 0 and d >= 3

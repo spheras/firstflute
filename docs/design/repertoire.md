@@ -144,7 +144,7 @@ Research of 2026-12-26. Nothing in the repository was changed.
 - **Caution:** flute and keyboard are merged in one harp track, and the keyboard is probably a modern realisation. Extract flute and bass only.
 - **Work:** medium-high.
 
-**18. J. S. Bach (attributed), Sonata in E flat BWV 1031** · level 4-5
+**18. J. S. Bach (attributed), Sonata in E flat BWV 1031** · level 4-5 · **DONE**, from the old Peters edition (plate 7790), the harpsichord written out by the composer
 - The famous Siciliana, inside the complete work. PDMX `SFEDKv`. **PARSED:** 247 bars, 3 movements, two tracks. The keyboard part is original here, not a realisation.
 - **Work:** medium.
 
@@ -184,7 +184,7 @@ Research of 2026-12-26. Nothing in the repository was changed.
 **28. C. P. E. Bach (d. 1788), Sonata in A minor Wq 132** · level 5 · solo
 - Mutopia `BachCPE/Wq132/` · LilyPond · CC BY-SA 2.5 · from the Giedde manuscript. **SEEN:** 3 movements, about 363 bars. **Work:** low; no accompaniment.
 
-**29. J. S. Bach (d. 1750), Sonata in B minor BWV 1030** · level 6
+**29. J. S. Bach (d. 1750), Sonata in B minor BWV 1030** · level 6 · **DONE**, from the autograph in Mutopia, gone over against the old Peters edition
 - Mutopia `BachJS/BWV1030/bwv1030/bwv1030-lys.zip` · Public Domain. **SEEN:** flute and Bach's own harpsichord part for all 3 movements. **Work:** medium.
 
 **30. Debussy (d. 1918), Syrinx** · level 6 · solo
@@ -246,7 +246,7 @@ Chosen for level, little work per piece, and variety. The first eight need no re
 
 **Order:** 1, 2 and 7 first, because the notes are already digital. Then 9. Items 10-12 depend on copying piano parts from print, so try one (op. 47) before promising the rest.
 
-**Next batch:** BWV 1039, BWV 1031, Andersen op. 55, Terschak op. 166, Godard op. 116. Mouquet can be started in January 2027.
+**Next batch:** BWV 1039, Andersen op. 55, Terschak op. 166, Godard op. 116. Mouquet can be started in January 2027.
 
 ---
 
@@ -290,7 +290,7 @@ Chosen for level, little work per piece, and variety. The first eight need no re
 - **Berbiguier op. 72, 36 easy duets:** the scan holds **only the first flute** (17 pages, checked to "Fine"). A second flute was not found. Usable at most as small solo pieces.
 - Loeillet op. 2 no. 12 (Mutopia): comes from a 1911 edition; take only flute, violin and bass.
 - PDMX Handel sonatas HWV 363b, 376, 378, 379: transposed for recorder, modern harpsichord.
-- PDMX BWV 1033: transposed. BWV 1032: a reconstruction, and already in the catalogue.
+- PDMX BWV 1033: transposed. BWV 1032: a modern reconstruction of the first movement, which is not ours to use. The Largo and the Allegro are copied from the old Peters edition (plate 7790); the first movement is left out, as there, because its end is lost.
 - Gaubert, Romance on IMSLP: a 1951 print.
 
 **Not free yet:** Moyse, Hüe, Hahn, Enescu, Jongen, Ibert; Gaubert's Sonatine (1937); Holst's Terzetto (published 1944).

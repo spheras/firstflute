@@ -1,0 +1,18 @@
+% The keyboard part, written out by the composer: the edition of Ferdinand David (1810–1873) and Friedrich Hermann (1828–1907), Peters, Leipzig, plate 7790. Nothing is added: where the right hand rests, it rests.
+M:6/8
+L:1/16
+K:Gm
+V:rh harpsichord
+!mp!B,GBG^FG B,GBGFG | A,CECA,C A,CECA,C | A,DA^F=EF DAcADA | zAG^FGD B,EDCDB, | G,GBG^FG CcecBc | =FcBABF DBdBAB |
+GBeB_AB GBc=ABG | A2F2z2 z6 | zFAcBd cBAGFE | DBdBAB DBdBAB | CEGECE CEGECE | CFcAGA FcecFc |
+B2zFGA BcdBFB- | BGA=EFG ABcADA- | A^FGABc ddg=f=ed | ccf=edc BcBAGF | =E^GAEFD ^C4D2 | =E^GAEFD ^C4D2 |
+=E2A,2z2 z6 | z12 | !mf!z4d2 eg^fgag | dg^fgag cedcBA | !mp!B,GBG^FG B,GBGFG | A,CECA,C A,CECA,C |
+A,DA^F=EF DAcADA | G3=FED C2cBAG | ^F4G2 A^cdABG | ^F4G2 A^cdABG | ^F=EFGAB c2B2A2 | G6- G3/2A/{G}^F4 |
+zGBG^FG B,GBGFG | zG^FGBG G3/2A/T^F4 | HG12 |]
+V:lh harpsichord clef=bass
+!mp!G,4z2 G,4z2 | G,4z2 G,4z2 | ^F,4z2 F,4z2 | G,4z2 G,,4z2 | G,4z2 A,4z2 | B,4z2 B,,4z2 |
+E,4z2 E,4=E,2 | F,4G,2 A,2F,2A,2 | B,2F,2G,2 A,2F,2A,2 | B,4z2 B,4z2 | B,4z2 B,4z2 | A,4z2 A,4z2 |
+B,4z2 B,,4z2 | F,4z2 ^F,4z2 | G,4z2 G,4C2 | F,4B,2 G,6 | A,4z2 A,4z2 | A,4z2 A,4z2 |
+!<(!A,A,,A,G,F,D, G,4z2 | F,4z2 =E,2^C,2A,,2 | !<)!!mf!D,A,D=CB,G, C4z2 | B,4z2 A,2^F,2D,2 | !mp!G,4z2 G,4z2 | G,4z2 G,4z2 |
+^F,4z2 F,4z2 | G,4z2 C,4z2 | D,4z2 D,4z2 | D,4z2 D,4z2 | D,4z2 ^F,,4z2 | G,,2A,,2B,,2 C,2D,2D,,2 |
+G,4z2 E,4z2 | ^C,4z2 D,4D,,2 | HG,,12 |]

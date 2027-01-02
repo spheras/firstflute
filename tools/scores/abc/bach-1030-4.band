@@ -1,0 +1,40 @@
+% The keyboard part, written out by the composer: the edition that Urs Metzger made from the autograph (Mutopia 2005/12/28-645, public domain). Nothing is added: where the right hand rests, it rests.
+M:12/16
+L:1/16
+K:Bm
+V:rh harpsichord
+!mf!|: z | [FBd]2z [Fce]2z [FBd]2z [Bdf]2z | [Bce]2z [^Aeg]2z [Aef]2z [Bdf]2z | [Beg]2z [B,FB]2z [CE^A]2z [DFB]2z |
+[EGB]2z [EGBe]2z [E^Ac]2z z2F | Bdc- cGF- Fed- dA^G- | ^Gfe- eB^A- Agf zAB | g^AB fAB eAB dAB |
+ceg ecB ^Acf edc | {c}d3 z2B Beg ^deB | {B}c3 z2A Adf cdA | B2B, D2G A2A, D2F |
+G2B D2B F2A D2A | B2E B2d cBA e3- | ecd FGE D3- D2D | DFA =CB,A, B,G,B, DB,D |
+E^GB DCB, CA,C ECE | F^Ac EDC DB,D FDF | ^GBd AGF ^EGB DCB, | FA^G- GDC- CBA- AE^D- |
+^DcB- BF^E- Edc zEF | d^EF cEF BEF AEF | ^GBd BGF ^EGc BAG | AFC ^E^GB AGF f2A |
+BA^G ^g2B cBA BGA | F^GA AGF f2B f2A | d2B ^E2F {F}^G3- G2C | CFA ^EFC D3 z2B, |
+B,E^G ^DEB, C3 z2c | F^EF dcB FEF cBA | F^EF BA^G FEF AGF | ^GBd cBA GF^E DCB, |
+A,2c CF^E F3 x2 & x6 F-C-^A,- [F,A,CF]2 :|: F | ^AcG- GF^E FcF- F=E^D | EcE- EDC DEF B,DF |
+A3- AGF G3- GFE | F3- FE^D E3 z2[GBe] | =c2z B2z A2z A2z & A2x G2F E2x B,2x | G2z E2z ^D3- D2B, & B,2x =C2x x6 |
+EGF- F=CB,- B,AG- GD^C- | CBA- AE^D- D=cB zDE | =c^DE BDE A6- | A2G TG2F dBG FGD |
+EAG- GAF G=cB- BcA | Bed- de=c Td6- | d12- | d12- |
+d2=c Tc2B TB2A TA2G | TG2F TF2E E3 z2C | A3- AGF G3- GFE | F3- FE^D E3- E=DC |
+^AcG- GF^E FcF- F=E^D | EcE- EDC DFB d3- | dGB E3- ECE A3- | AFA D3- DB,D G3- |
+GEG c3- c^Ac f2z | z3 z2B, ^A,F,A, C^EF | B,^G,B, D^EF C2c ^A2=E | D2d B2F E2e c2^A |
+B2z ^A2z d2z Tc2B | ^Agf- fBA- Ae^d- daf | g2G B2e f2F B2f | e2g B2g d2f B2d |
+G2e ^A2B A^GF c3- | c^AB DEC B,D-F- [DFB]2 & x6 xD2 x2 :|
+V:lh harpsichord clef=bass
+!mf!|: z | B,2z ^A,2z B,2z B,,2z | C,2z C2z D2z B,2z | E,2z D,2z G,2z F,2z |
+E,2z C,2z F,2z ^A,2z | B,2z F,2z B,,2D, F,2B, | C,2E, ^A,2C D,2F, B,2D | E,2z D,2z G,2z F,2z |
+G,2z G,,2z F,,2z ^A,,2z | B,,2z D,2z E,2z G,2z | A,,2z C,2z D,2z F,2z | G,3- G,F,E, F,3- F,E,D, |
+B,3- B,A,G, A,3- A,G,F, | G,2z E,2z A,2z C2z | D2F, A,2A,, D,3- D,A,,D, | F,2z D,2z G,,3- G,,G,F, |
+^G,2z E,2z A,,3- A,,A,G, | ^A,2z F,2z B,,3- B,,B,A, | B,3- B,2B,, B,3- B,A,^G, | A,2z ^E,2z F,2z F,,2z |
+^G,,2z C,2z A,,2z F,,2z | B,,2z A,,2z D,2z C,2z | B,,2z ^G,,2z C,2z ^E,2z | F,2z C,2z F,,2z z2F, |
+^G,2B, ^E,2G, A,2z F,2z | B,2z C2z D2z C2z | B,2z D2z C2z ^E,2z | F,2z A,2z B,2z D,2z |
+E,2z ^G,2z A,2E, C3- | CB,A, B,A,^G, A,3- A,G,F, | D3- DCB, C3- CB,A, | B,2z z2^B, C2z z2^E, |
+F,2A,, C,2C,, F,,3- F,,2 :|: z | F,^A,C F,2z F,A,B, F,2z | F,^A,C F,2F,, B,,2z z3 |
+B,,^D,F, B,,2z B,,D,E, B,,2z | B,,^D,F, B,,2B, E,2F, G,2E, | A,2z B,2z =C2z ^D,2z | E,2z =C,2z B,,^D,F, A,G,F, & x6 F,2x x3 |
+G,2z ^D,2z E,2z E,,2z | F,,2z F,2z G,2z ^G,2z | A,2z E,2z =C,2z D,2z | G,2z D,2z B,,2G, A,2B, |
+=C,2z D,2z E,2z F,2z | G,,2z A,,2z B,,D,F, A,G,F, | E,2z F,2z G,2z G,,2z | A,,2z A,2z B,2z G,2z |
+=C2z G,2z A,2z E,2z | F,2z G,2z ^A,,2C, A,,2F,, | B,,^D,F, B,,2z B,,D,E, B,,2z | B,,^D,F, B,2B,, E,2=D, C,2E, |
+F,^A,C F,2z F,A,B, F,2z | F,^A,C F,2F,, B,,2A,, G,,2F,, | E,,2z G,,2z A,,2z C,2z | D,,2z F,,2z G,,2z B,,2z |
+C,2z E,2z F,2F,, ^A,,2C, | D,2F,, B,,2D, F,3- F,C,^A,, | F,,3- F,,B,,D, F,^E,F, F,,^A,,C, | F,^E,F, F,,B,,D, F,E,F, F,,^A,,C, |
+F,^E,F, F,,^A,,C, F,E,F, F,,A,,C, | F,^E,F, F,,B,,D, F,=E,F, F,,B,,^D, | E,3- E,D,C, D,3- D,C,B,, | G,3- G,F,E, F,3- F,E,D, |
+E,2z C,2z F,2z ^A,,2z | B,,2D, F,2F,, B,,F,,D,, HB,,,2 :|
